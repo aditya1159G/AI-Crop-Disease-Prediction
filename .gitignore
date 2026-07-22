@@ -1,0 +1,6 @@
+Dataset/
+.venv/
+__pycache__/
+logs/
+outputs/temp_uploads/
+*.pyc
